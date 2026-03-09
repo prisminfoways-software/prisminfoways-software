@@ -16,7 +16,7 @@ We are a premier IT solutions provider specializing in driving digital transform
 
 ### 📝 Latest Insights & Blogs
 * 📖 [Why Integrated IT Solutions are the Backbone of Modern Business in 2026](https://medium.com/@ajaykumar.kumar800)
-* 🎨 [Explore our recent projects and case studies on Behance](https://www.behance.net/prisminfoway)
+* 🎨 [Explore our recent projects and case studies on Behance](https://www.behance.net/gallery/245303637/Modern-Web-Dev-2026-AI-Edge-Computing-Solutions)
 
 ### 📫 Let's Connect!
 * 📍 **Location:** Gurugram, India
