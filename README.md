@@ -1,28 +1,24 @@
-# Welcome to Prism Infoways 🚀
+## Welcome to Prism Infoways 🚀
 
-We are a premier IT solutions provider specialized in driving digital transformation.
+We are a premier IT solutions provider specializing in driving digital transformation and empowering businesses globally.
 
-### Our Core Services:
-* 🌐 **[Web Development](https://prisminfoways.com/)** - Custom & Scalable Websites.
-* 📱 **[Mobile App Development](https://prisminfoways.com/)** - High-performance iOS & Android Apps.
-* 🔒 **[Cyber Security](https://prisminfoways.com/)** - Protecting your digital assets in 2026.
-* 🤖 **[AI & Automation](https://prisminfoways.com/)** - Future-ready business solutions.
+### 💼 Our Core Services
+* 🌐 **Web Development** - Custom & Scalable Websites
+* 📱 **Mobile App Development** - High-performance iOS & Android Apps
+* 🔒 **Cyber Security** - Protecting your digital assets in 2026
+* 🤖 **AI & Automation** - Future-ready business solutions
 
----
-📍 **Location:** Gurugram, India  
-🔗 **Official Website:** [prisminfoways.com](https://prisminfoways.com/)## Hi there 👋
+### 🛠️ Tech Stack & Expertise
+* **Frontend:** React, Next.js, HTML5/CSS3
+* **Backend:** Node.js, Python, PHP
+* **Cloud & Security:** AWS, Advanced Cyber Security Protocols
+* **Database:** MySQL, MongoDB
 
-<!--
-**prisminfoways-software/prisminfoways-software** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 📝 Latest Insights & Blogs
+* 📖 [Why Integrated IT Solutions are the Backbone of Modern Business in 2026](Yahan_Apne_Blog_Ka_Link_Daalein)
+* 🎨 [Explore our recent projects and case studies on Behance](Yahan_Apne_Behance_Ka_Link_Daalein)
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 📫 Let's Connect!
+* 📍 **Location:** Gurugram, India
+* 🔗 **Official Website:** [prisminfoways.com](https://prisminfoways.com)
+* 📧 **Email:** [contact@prisminfoways.com](mailto:contact@prisminfoways.com)
