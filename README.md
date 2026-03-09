@@ -15,7 +15,7 @@ We are a premier IT solutions provider specializing in driving digital transform
 * **Database:** MySQL, MongoDB
 
 ### 📝 Latest Insights & Blogs
-* 📖 [Why Integrated IT Solutions are the Backbone of Modern Business in 2026](https://medium.com/@ajaykumar.kumar800)
+* 📖 [Why Integrated IT Solutions are the Backbone of Modern Business in 2026]([https://medium.com/@ajaykumar.kumar800])
 * 🎨 [Explore our recent projects and case studies on Behance](https://www.behance.net/prisminfoway)
 
 ### 📫 Let's Connect!
